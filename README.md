@@ -1,7 +1,7 @@
 ### 👨‍💻 Backend Developer | Java & Spring Boot 
 
  <div class="header">
-      <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=F5C0CA&text=YeonJin's%20GitHub%20&height=150&fontSize=60&descAlignY=75&descAlign=60" alt="Yunji's GitHub">
+      <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=F5C0CA&text=Yunji's%20GitHub%20&height=150&fontSize=60&descAlignY=75&descAlign=60" alt="Yunji's GitHub">
     </div>
 <div align= "center">
     <h2 style="border-bottom: 1px solid #d8dee4; color: #282d33;"> 🧑‍💻 Contact me 🧑‍💻 </h2>
@@ -33,7 +33,9 @@
 ### 📊 GitHub Stats & Language Usage
 
 <p align="center">
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=yunji1014&show_icons=true&theme=holi)
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=yunji1014&show_icons=true&theme=radical&include_all_commits=true&count_private=true" />
+  
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yunji1014&layout=compact&theme=radical&hide_langs_below=1" />
 </p>
 
 ---
