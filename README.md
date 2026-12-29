@@ -1,4 +1,4 @@
-# 안녕하세요, 백엔드 개발자 Yunji입니다 👋
+# 안녕하세요, AI Product Engineer Yunji입니다 👋
 
 > **Java와 Spring Boot로 서버를 만듭니다.**
 > API 설계부터 데이터 저장, 캐싱, 배포까지 다룹니다.
