@@ -22,7 +22,7 @@
 | 프로젝트 | 내가 한 일 | 기술 |
 | :-- | :-- | :-- |
 | [도착까지](https://github.com/KUSITMS-BYARRIVAL/BYARRIVAL_BE.git) | 해결한 문제와 결과 한 줄 | Java, Spring Boot, PostgreSQL | 
-| [talktalk coach] (https://github.com/talktalk-coach/backend.git) | 해결한 문제와 결과 한 줄 | Java, Spring Boot, PostgreSQL |
+| [톡톡코치](https://github.com/talktalk-coach/backend.git) | 해결한 문제와 결과 한 줄 | Java, Spring Boot, PostgreSQL |
 
 ## 📫 Contact
 
